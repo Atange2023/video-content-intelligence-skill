@@ -1,0 +1,18 @@
+{
+  "failed": 0,
+  "output_files": [
+    "video-1.json",
+    "video-1.md",
+    "video-1.docx"
+  ],
+  "results": [
+    {
+      "canonical_url": "user://inline-transcript",
+      "error": null,
+      "status": "succeeded",
+      "title": null
+    }
+  ],
+  "succeeded": 1,
+  "total": 1
+}

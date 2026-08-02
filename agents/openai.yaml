@@ -1,0 +1,4 @@
+﻿interface:
+  display_name: "视频内容智能分析"
+  short_description: "提取可验证的视频讲稿并生成结构化分析文档"
+  default_prompt: "请提取并分析这些视频；无法取得真实字幕或音频时明确记录失败，不要编造讲稿。"

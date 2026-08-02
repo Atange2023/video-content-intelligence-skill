@@ -1,0 +1,12 @@
+{
+  "host_name": "doubao",
+  "transcript_candidates": [
+    {
+      "source_type": "host_subtitle",
+      "source_locator": "https://www.douyin.com/video/123#host-subtitle",
+      "text": "示例字幕文本，仅用于展示字段结构，不代表任何真实平台提取成功。"
+    }
+  ],
+  "title": "示例标题（不是字幕）",
+  "description": "示例描述（不是字幕）"
+}

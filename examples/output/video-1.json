@@ -1,0 +1,103 @@
+{
+  "analysis": {
+    "dimensions": {
+      "cta": {
+        "conclusion": "证据不足，无法判断",
+        "evidence": [
+          "缺少该维度的直接讲稿证据。"
+        ],
+        "status": "unknown"
+      },
+      "emotion": {
+        "conclusion": "证据不足，无法判断",
+        "evidence": [
+          "缺少该维度的直接讲稿证据。"
+        ],
+        "status": "unknown"
+      },
+      "hook": {
+        "conclusion": "证据不足，无法判断",
+        "evidence": [
+          "缺少该维度的直接讲稿证据。"
+        ],
+        "status": "unknown"
+      },
+      "proof": {
+        "conclusion": "证据不足，无法判断",
+        "evidence": [
+          "缺少该维度的直接讲稿证据。"
+        ],
+        "status": "unknown"
+      },
+      "structure": {
+        "conclusion": "numbered structure is explicit",
+        "evidence": [
+          "第一，会前写清议题、负责人和期望决策",
+          "第二，只邀请能提供信息或参与决策的人",
+          "第三，会后记录决定、负责人和截止时间"
+        ],
+        "status": "known"
+      },
+      "tags": {
+        "conclusion": "证据不足，无法判断",
+        "evidence": [
+          "缺少该维度的直接讲稿证据。"
+        ],
+        "status": "unknown"
+      },
+      "value": {
+        "conclusion": "证据不足，无法判断",
+        "evidence": [
+          "缺少该维度的直接讲稿证据。"
+        ],
+        "status": "unknown"
+      }
+    }
+  },
+  "attempts": [],
+  "classification": {
+    "confidence": 0.8500000000000001,
+    "content_type": "专业主题报告",
+    "evidence": [
+      "第一，会前写清议题、负责人和期望决策",
+      "第二，只邀请能提供信息或参与决策的人",
+      "第三，会后记录决定、负责人和截止时间"
+    ]
+  },
+  "error": null,
+  "metadata": {
+    "author": null,
+    "description": null,
+    "duration_seconds": null,
+    "metrics": {},
+    "published_at": null,
+    "tags": [],
+    "title": null
+  },
+  "processed_text": {
+    "cleaned_transcript": "大家好，今天我们讨论一个具体问题：团队怎样减少无效会议。先看判断标准。一次会议只有在需要同步复杂信息、共同做出决定，或者解决跨角色分歧时才值得召开。如果只是单向播报进度，应改用异步文档。执行时可以分三步。第一，会前写清议题、负责人和期望决策；第二，只邀请能提供信息或参与决策的人；第三，会后记录决定、负责人和截止时间。我们团队试行四周后，每周例会总时长从六小时降到四小时，但这个结果只代表当时的团队环境。最后请检查下周的会议：能异步完成的就取消，必须召开的则补齐议题和期望决策。",
+    "optimized_text": "## 内容\n\n大家好，今天我们讨论一个具体问题：团队怎样减少无效会议。先看判断标准。一次会议只有在需要同步复杂信息、共同做出决定，或者解决跨角色分歧时才值得召开。如果只是单向播报进度，应改用异步文档。执行时可以分三步。第一，会前写清议题、负责人和期望决策；第二，只邀请能提供信息或参与决策的人；第三，会后记录决定、负责人和截止时间。我们团队试行四周后，每周例会总时长从六小时降到四小时，但这个结果只代表当时的团队环境。最后请检查下周的会议：能异步完成的就取消，必须召开的则补齐议题和期望决策。",
+    "raw_transcript": "大家好，今天我们讨论一个具体问题：团队怎样减少无效会议。\n\n先看判断标准。一次会议只有在需要同步复杂信息、共同做出决定，或者解决跨角色分歧时才值得召开。如果只是单向播报进度，应改用异步文档。\n\n执行时可以分三步。第一，会前写清议题、负责人和期望决策；第二，只邀请能提供信息或参与决策的人；第三，会后记录决定、负责人和截止时间。我们团队试行四周后，每周例会总时长从六小时降到四小时，但这个结果只代表当时的团队环境。\n\n最后请检查下周的会议：能异步完成的就取消，必须召开的则补齐议题和期望决策。\n",
+    "transformations": [
+      "added neutral heading",
+      "grouped sourced sentences"
+    ]
+  },
+  "ref": {
+    "canonical_url": "user://inline-transcript",
+    "input_index": 0,
+    "original_url": "user://inline-transcript",
+    "platform": "unknown",
+    "video_id": null
+  },
+  "status": "succeeded",
+  "title": "user://inline-transcript",
+  "transcript": {
+    "confidence": null,
+    "content_hash": "ebbb892466821fed4d7eff40ee0fd5d343f6a7de0ceff2af43f76723d9c7dc61",
+    "language": null,
+    "raw_text": "大家好，今天我们讨论一个具体问题：团队怎样减少无效会议。\n\n先看判断标准。一次会议只有在需要同步复杂信息、共同做出决定，或者解决跨角色分歧时才值得召开。如果只是单向播报进度，应改用异步文档。\n\n执行时可以分三步。第一，会前写清议题、负责人和期望决策；第二，只邀请能提供信息或参与决策的人；第三，会后记录决定、负责人和截止时间。我们团队试行四周后，每周例会总时长从六小时降到四小时，但这个结果只代表当时的团队环境。\n\n最后请检查下周的会议：能异步完成的就取消，必须召开的则补齐议题和期望决策。\n",
+    "source_locator": "user://inline-transcript",
+    "source_type": "user_transcript"
+  }
+}

@@ -1,0 +1,6 @@
+# Later sources override earlier ones: defaults < this YAML < VCI_* env < CLI.
+output_dir: video-content-output
+whisper_model: base
+host_name: local
+# Capability flag only; this does not claim that any platform is reachable.
+live_network: false
